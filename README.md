@@ -182,6 +182,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 ### Data Analytics
 - [alphai](./plugins/alphai)
 - [analytics-reporter](./plugins/analytics-reporter)
+- [claude-worth](https://github.com/milhero/claude-worth) - Cost per project for Claude Code: API value against your real subscription invoices, from an archive that outlives the 30-day log cleanup. Also a status line with weekly, model and five-hour limits.
 - [crypto-trading-desk](./plugins/crypto-trading-desk)
 - [data-scientist](./plugins/data-scientist)
 - [dna-claude-analysis](./plugins/dna-claude-analysis)
